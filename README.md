@@ -15,14 +15,14 @@ $ ls
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=1251954&show_icons=true&bg_color=000000&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C&ring_color=DC143C&border_color=DC143C" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1251954&layout=compact&bg_color=000000&title_color=DC143C&text_color=FFFFFF&border_color=DC143C" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MR-Rocheteau&layout=compact&bg_color=000000&title_color=DC143C&text_color=FFFFFF&border_color=DC143C" alt="Top languages" />
 </p>
 
 ##
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1251954/1251954/output/github-contribution-grid-snake-dark.svg">
-    <img alt="snake" src="https://raw.githubusercontent.com/1251954/1251954/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MR-Rocheteau/MR-Rocheteau/output/github-contribution-grid-snake-dark.svg">
+    <img alt="snake" src="https://raw.githubusercontent.com/MR-Rocheteau/MR-Rocheteau/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
